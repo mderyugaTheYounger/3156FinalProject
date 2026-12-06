@@ -1,0 +1,6 @@
+# Ignore everything in the workspace
+*
+
+# Keep only the project notebook and .gitignore
+!ML_Final_Project.ipynb
+!.gitignore
